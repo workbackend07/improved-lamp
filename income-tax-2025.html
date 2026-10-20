@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="nrilogo2.png" type="image/png">
+  <title>Income-tax Act, 2025 — Guide for NRIs | NRI TAX & INVEST SERVICES</title>
+  <meta name="description" content="Guide to the Income-tax Act, 2025: sections, form renumbering and compliance for NRIs." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <!-- header copied from site layout -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <div class="flex items-center gap-4">
+          <button id="menuBtn" aria-controls="mobileMenu" aria-expanded="false" aria-label="Toggle menu" class="lg:hidden text-slate-800">
+            <i data-lucide="menu"></i>
+          </button>
+          <div><a href="index.html#home" class="brand-logo-link"><img src="nrilogo1.png" alt="NRI Logo" class="brand-icon"><img src="nri1.png" alt="NRI Tax & Invest Services" class="brand-logo"></a>
+          </div>
+        </div>
+
+        <nav class="hidden lg:flex items-center gap-10 text-sm font-medium text-slate-700">
+          <a href="index.html#home" class="nav-link">Home</a>
+          <div class="services-menu">
+            <a href="index.html#services" class="nav-link">Services</a>
+            <div class="services-dropdown services-dropdown-columns">
+              <div class="services-dropdown-group">
+                <h3>Taxation Services</h3>
+                <a href="nri-tax-advisory.html">NRI Tax Advisory</a>
+                <a href="dtaa.html">DTAA</a>
+                <a href="us-tax-implications-and-reporting-requirement.html">US Tax Implications & Reporting</a>
+                <a href="cross-border-advisory.html">Cross-Border Advisory</a>
+                <a href="estate-planning.html">Estate Planning</a>
+              </div>
+              <div class="services-dropdown-group">
+                <h3>Investment Services</h3>
+                <div class="nested-dropdown-parent">
+                  <a href="mutual-funds.html" class="nested-menu-trigger">Mutual Funds</a>
+                  <div class="nested-dropdown">
+                    <a href="sip.html">SIP Investment</a>
+                    <a href="lumpsum.html">Lumpsum Investment</a>
+                    <a href="wealth-management.html">Wealth Management</a>
+                  </div>
+                </div>
+                <a href="relationship-support.html">Relationship Support</a>
+                <a href="gift-city-services.html">Gift City Services</a>
+                <a href="portfolio-investment-services.html">Portfolio Investment Services</a>
+              </div>
+</div>
+          </div>
+          <div class="services-menu">
+            <a href="index.html#insights" class="nav-link">Insights</a>
+            <div class="services-dropdown">
+              <div class="services-dropdown-group">
+                <a href="preserve-legacy.html">Preserve Your Legacy. Transfer Wealth Smoothly.</a>                <a href="unlock-liquidity.html">Unlock Liquidity Without Selling Your Investments</a>                <a href="income-tax-2025.html">Income-tax Act, 2025 Insights</a>
+              </div>
+            </div>
+          </div>
+          <a href="index.html#contact" class="nav-link">Contact</a>
+          <a href="about.html" class="nav-link">About</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="https://jerryjohnk.wealthmagic.in" target="_blank" rel="noopener noreferrer" class="btn-portal px-4 py-2 md:px-5 md:py-3 text-xs md:text-sm font-semibold">Client Portal</a>
+          <a href="riskprofile.html" class="hidden md:flex items-center gap-2 border border-slate-200 bg-white text-slate-900 px-5 py-3 rounded-full text-sm font-semibold hover:bg-slate-50 transition"><i data-lucide="layout-grid" class="w-4 h-4"></i>Risk Matrix</a>
+          <a href="calculators.html" class="hidden md:flex items-center gap-2 bg-slate-900 text-white px-5 py-3 rounded-full text-sm font-semibold hover:bg-slate-800 transition"><i data-lucide="calculator" class="w-4 h-4"></i>Calculator</a>
+        </div>
+      </div>
+    </div>
+    <div id="mobileMenu" class="lg:hidden bg-white">
+      <div class="px-6 py-5 flex flex-col gap-5 text-slate-700 font-medium">
+        <a href="index.html#home">Home</a>
+
+        <button type="button" class="mobile-collapse-btn flex items-center justify-between w-full py-2" aria-expanded="false" data-target="mobileServices">
+          <span>Services</span>
+          <i data-lucide="chevron-down" class="w-4 h-4"></i>
+        </button>
+        <div id="mobileServices" class="mobile-submenu hidden pl-4">
+          <button type="button" class="mobile-collapse-btn flex items-center justify-between w-full py-2" aria-expanded="false" data-target="mobileTaxation">
+            <span>Taxation Services</span>
+            <i data-lucide="chevron-down" class="w-4 h-4"></i>
+          </button>
+          <div id="mobileTaxation" class="mobile-submenu hidden pl-4">
+            <a href="nri-tax-advisory.html" class="block py-1">NRI Tax Advisory</a>
+            <a href="dtaa.html" class="block py-1">DTAA</a>
+            <a href="us-tax-implications-and-reporting-requirement.html" class="block py-1">US Tax Implications & Reporting</a>
+            <a href="cross-border-advisory.html" class="block py-1">Cross-Border Advisory</a>
+            <a href="estate-planning.html" class="block py-1">Estate Planning</a>
+          </div>
+
+          <button type="button" class="mobile-collapse-btn flex items-center justify-between w-full py-2" aria-expanded="false" data-target="mobileInvestment">
+            <span>Investment Services</span>
+            <i data-lucide="chevron-down" class="w-4 h-4"></i>
+          </button>
+          <div id="mobileInvestment" class="mobile-submenu hidden pl-4">
+            <button type="button" class="mobile-collapse-btn flex items-center justify-between w-full py-2" aria-expanded="false" data-target="mobileMutualFunds">
+              <span>Mutual Funds</span>
+              <i data-lucide="chevron-down" class="w-4 h-4"></i>
+            </button>
+            <div id="mobileMutualFunds" class="mobile-submenu hidden pl-4">
+              <a href="mutual-funds.html" class="block py-1">Mutual Funds</a>
+              <a href="sip.html" class="block py-1">SIP Investment</a>
+              <a href="lumpsum.html" class="block py-1">Lumpsum Investment</a>
+              <a href="wealth-management.html" class="block py-1">Wealth Management</a>
+            </div>
+            <a href="relationship-support.html" class="block py-1">Relationship Support</a>
+            <a href="gift-city-services.html" class="block py-1">Gift City Services</a>
+            <a href="portfolio-investment-services.html" class="block py-1">Portfolio Investment Services</a>
+          </div>
+        </div>
+
+        <button type="button" class="mobile-collapse-btn flex items-center justify-between w-full py-2" aria-expanded="false" data-target="mobileInsights">
+          <span>Insights</span>
+          <i data-lucide="chevron-down" class="w-4 h-4"></i>
+        </button>
+        <div id="mobileInsights" class="mobile-submenu hidden pl-4">
+          <a href="preserve-legacy.html" class="block py-1">Preserve Your Legacy. Transfer Wealth Smoothly.</a>
+          <a href="unlock-liquidity.html" class="block py-1">Unlock Liquidity Without Selling Your Investments</a>
+          <a href="income-tax-2025.html" class="block py-1">Income-tax Act, 2025 Insights</a>
+        </div>
+
+        <a href="calculators.html">Calculators</a>
+        <a href="riskprofile.html">Risk Matrix</a>
+        <a href="index.html#faq">FAQs</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="about.html">About</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="pt-28">
+    <section class="section-space bg-white">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="fade-up">
+          <p class="uppercase tracking-[4px] text-sm text-slate-500 mb-5">Income-tax Act, 2025</p>
+          <h1 class="text-4xl md:text-6xl font-bold text-slate-900 leading-tight">Income-tax Act, 2025: A Guide to Key Changes for NRIs</h1>
+          <p class="mt-8 text-lg text-slate-600 leading-relaxed">Sections, forms and compliance requirements — concise guidance for non-resident Indians navigating the renumbered Income-tax Act, 2025.</p>
+          <div class="mt-10"><a href="index.html#contact" class="btn-gold px-8 py-4 rounded-full font-semibold text-sm">Discuss Your Case</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space bg-slate-50">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="fade-up prose max-w-none">
+          <p><strong>Income-tax Act, 2025: A Guide to Key Changes for NRIs – Sections, Forms and Compliance Requirements</strong></p>
+          <p>For NRIs, the new Income-tax Act, 2025 is more of a <strong>restructuring and renumbering exercise</strong> than a complete change in taxation. Most NRI tax principles, DTAA benefits, capital gains provisions, and foreign asset taxation continue substantially as before. However, several section numbers, forms, and compliance procedures have changed.</p>
+
+          <h2>1. Introduction of “Tax Year”</h2>
+          <p>One of the biggest structural changes is the replacement of Previous Year (PY) and Assessment Year (AY) with a single concept called <strong>Tax Year</strong>. This is intended to reduce confusion, especially for international taxpayers and NRIs.</p>
+          <div class="grid gap-6 md:grid-cols-2 mt-6">
+            <div class="rounded-3xl border border-slate-200 bg-white p-6">
+              <h3 class="font-semibold text-slate-900 mb-3">Old System</h3>
+              <ul class="list-disc list-inside text-slate-600 space-y-2"><li>Previous Year 2025-26</li><li>Assessment Year 2026-27</li></ul>
+            </div>
+            <div class="rounded-3xl border border-slate-200 bg-white p-6">
+              <h3 class="font-semibold text-slate-900 mb-3">New System</h3>
+              <ul class="list-disc list-inside text-slate-600 space-y-2"><li>Tax Year 2026-27</li></ul>
+            </div>
+          </div>
+
+          <h2>2. NRI Taxation Provisions Renumbered</h2>
+          <p>The special NRI taxation regime has largely been retained, but section numbers have changed. The Income Tax Department has clarified these provisions are substantially unchanged.</p>
+          <div class="space-y-4 mt-6">
+            <div class="rounded-3xl border border-slate-200 bg-white p-6"><p class="font-semibold">Section 115D → Section 213</p><p class="text-slate-600">Taxation of investment income of NRIs.</p></div>
+            <div class="rounded-3xl border border-slate-200 bg-white p-6"><p class="font-semibold">Section 115E → Section 214</p><p class="text-slate-600">Concessional tax on specified investments.</p></div>
+            <div class="rounded-3xl border border-slate-200 bg-white p-6"><p class="font-semibold">Section 115F → Section 215</p><p class="text-slate-600">Capital gains exemption on reinvestment.</p></div>
+            <div class="rounded-3xl border border-slate-200 bg-white p-6"><p class="font-semibold">Section 115G → Section 216</p><p class="text-slate-600">Return filing exemption for certain NRIs.</p></div>
+            <div class="rounded-3xl border border-slate-200 bg-white p-6"><p class="font-semibold">Section 115H → Section 217</p><p class="text-slate-600">Continuation of benefits after becoming resident.</p></div>
+          </div>
+
+          <h2>3. Return Filing Exemption for Certain NRIs Continues</h2>
+          <p>This benefit continues under <strong>Section 216</strong> of the new Act when income is only investment income or long-term capital gains and appropriate TDS has been deducted.</p>
+
+          <h2>4. DTAA and Foreign Tax Credit Forms Changed</h2>
+          <div class="space-y-4 mt-4">
+            <div class="rounded-3xl border border-slate-200 bg-white p-6"><p class="font-semibold">Form 10F → Form 41</p><p class="text-slate-600">DTAA declaration.</p></div>
+            <div class="rounded-3xl border border-slate-200 bg-white p-6"><p class="font-semibold">Form 67 → Form 44</p><p class="text-slate-600">Foreign Tax Credit (FTC).</p></div>
+            <div class="rounded-3xl border border-slate-200 bg-white p-6"><p class="font-semibold">Form 15CA → Form 145</p><p class="text-slate-600">Foreign remittance declaration.</p></div>
+            <div class="rounded-3xl border border-slate-200 bg-white p-6"><p class="font-semibold">Form 15CB → Form 146</p><p class="text-slate-600">CA certificate for remittance.</p></div>
+            <div class="rounded-3xl border border-slate-200 bg-white p-6"><p class="font-semibold">Form 61B → Form 166</p><p class="text-slate-600">FATCA / CRS reporting.</p></div>
+          </div>
+
+          <h2>5. TDS Forms Renumbered</h2>
+          <div class="space-y-4 mt-4">
+            <div class="rounded-3xl border border-slate-200 bg-white p-6"><p class="font-semibold">Form 16 → Form 130</p></div>
+            <div class="rounded-3xl border border-slate-200 bg-white p-6"><p class="font-semibold">Form 16A → Form 131</p></div>
+            <div class="rounded-3xl border border-slate-200 bg-white p-6"><p class="font-semibold">Form 24Q → Form 138</p></div>
+            <div class="rounded-3xl border border-slate-200 bg-white p-6"><p class="font-semibold">Form 26Q → Form 140</p></div>
+            <div class="rounded-3xl border border-slate-200 bg-white p-6"><p class="font-semibold">Form 27Q → Form 144</p></div>
+            <div class="rounded-3xl border border-slate-200 bg-white p-6"><p class="font-semibold">Form 26AS → Form 168</p></div>
+          </div>
+
+          <h2>6. Form 15G / 15H Replaced</h2>
+          <p>The declaration forms for non-deduction have been consolidated into <strong>Form 121</strong>.</p>
+
+          <h2>7. Residence Provisions Continue</h2>
+          <p>Residence provisions remain, now starting from <strong>Section 6</strong> of the Income-tax Act, 2025.</p>
+
+          <h2>8. Foreign Remittance Compliance</h2>
+          <p>Revised Form 145 (earlier 15CA) and Form 146 (earlier 15CB) continue to apply for remittances and certificates.</p>
+
+          <h2>9. No Major Change in DTAA Benefits</h2>
+          <p>DTAA benefits continue; treaty relief claim methods are substantially the same though form and section references changed.</p>
+
+          <p class="mt-8 text-slate-600">For tailored advice, <a href="index.html#contact" class="text-sky-600 hover:underline">contact us</a> or schedule a consultation.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- footer copied from site layout -->
+  <footer class="bg-slate-950 text-slate-400 py-14">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid gap-10 md:grid-cols-[1.4fr_0.6fr] items-start">
+        <div>
+          <h4 class="text-white font-semibold mb-5">Disclaimer</h4>
+          <p class="leading-relaxed text-sm">Mutual fund investments are subject to market risks, read all scheme related documents carefully.</p>
+          <a href="disclosures.html" class="footer-link mt-4 inline-block">Disclosures</a>
+        </div>
+        <div class="flex flex-col justify-end gap-6">
+          <div class="border-t border-slate-800 pt-8 text-sm flex flex-col md:flex-row items-center justify-between gap-4">
+            <p>&copy; 2026 NRI TAX & INVEST SERVICES. All Rights Reserved.</p>
+            <div class="flex gap-6"><a href="index.html" class="footer-link">Home</a><a href="index.html#contact" class="footer-link">Contact</a><a href="privacy.html" class="footer-link">Privacy Policy</a><a href="terms.html" class="footer-link">Terms</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
+
+
+
+
+

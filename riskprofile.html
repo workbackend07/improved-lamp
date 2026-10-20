@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <link rel="icon" href="nrilogo2.png" type="image/png">
+  <meta name="theme-color" content="#071c34" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Risk Profile | NRI TAX & INVEST SERVICES</title>
+  <meta name="description" content="Risk profile questionnaire for NRI wealth and investment planning." />
+  <meta name="keywords" content="risk profile, NRI investment quiz, financial risk assessment" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-loading">
+  <div id="site-loader" class="site-loader site-loader-new" role="status" aria-live="polite" aria-label="Preparing your Risk Matrix">
+    <div class="risk-loader-card">
+      <div class="risk-loader-mark" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <p class="risk-loader-eyebrow">NRI TAX <span>&amp;</span> INVEST SERVICES</p>
+      <p class="risk-loader-title">Preparing your Risk Matrix</p>
+      <p class="risk-loader-status">Building a clearer picture of your investment profile</p>
+      <div class="risk-loader-progress" aria-hidden="true"><span></span></div>
+    </div>
+  </div>
+
+  <template id="site-loader-abc1">
+    <div class="site-loader" role="status" aria-live="polite" aria-label="Loading NRI Tax & Invest Services">
+      <div class="site-loader-content">
+        <div class="site-loader-ring" aria-hidden="true">
+          <img src="nrilogo1.png" alt="" class="site-loader-logo">
+        </div>
+        <div class="site-loader-brand">NRI TAX <span>&amp;</span> INVEST SERVICES</div>
+        <div class="site-loader-status">Preparing your experience</div>
+        <div class="site-loader-progress" aria-hidden="true"><span></span></div>
+      </div>
+    </div>
+  </template>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="fixed top-0 left-0 w-full z-50 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <div class="flex items-center gap-4">
+          <button id="menuBtn" aria-controls="mobileMenu" aria-expanded="false" aria-label="Toggle menu" class="lg:hidden text-slate-800">
+            <i data-lucide="menu"></i>
+          </button>
+          <div><a href="index.html#home" class="brand-logo-link"><img src="nrilogo1.png" alt="NRI Logo" class="brand-icon"><img src="nri1.png" alt="NRI Tax & Invest Services" class="brand-logo"></a>
+          </div>
+        </div>
+
+        <nav class="hidden lg:flex items-center gap-10 text-sm font-medium text-slate-700">
+          <a href="index.html#home" class="nav-link">Home</a>
+          <div class="services-menu">
+            <a href="index.html#services" class="nav-link">Services</a>
+            <div class="services-dropdown services-dropdown-columns">
+              <div class="services-dropdown-group">
+                <h3>Taxation Services</h3>
+                <a href="nri-tax-advisory.html">NRI Tax Advisory</a>
+                <a href="dtaa.html">DTAA</a>
+                <a href="us-tax-implications-and-reporting-requirement.html">US Tax Implications & Reporting</a>
+                <a href="cross-border-advisory.html">Cross-Border Advisory</a>
+                <a href="estate-planning.html">Estate Planning</a>
+                
+              </div>
+              <div class="services-dropdown-group">
+                <h3>Investment Services</h3>
+                <div class="nested-dropdown-parent">
+                  <a href="mutual-funds.html" class="nested-menu-trigger">Mutual Funds</a>
+                  <div class="nested-dropdown">
+                    <a href="sip.html">SIP Investment</a>
+                    <a href="lumpsum.html">Lumpsum Investment</a>
+                    <a href="wealth-management.html">Wealth Management</a>
+                  </div>
+                </div>
+                <a href="relationship-support.html">Relationship Support</a>
+                <a href="gift-city-services.html">Gift City Services</a>
+                <a href="portfolio-investment-services.html">Portfolio Investment Services</a>
+              </div>
+</div>
+          </div>
+          <div class="services-menu">
+            <a href="index.html#insights" class="nav-link">Insights</a>
+            <div class="services-dropdown">
+              <div class="services-dropdown-group">
+                <a href="preserve-legacy.html">Preserve Your Legacy. Transfer Wealth Smoothly.</a>                <a href="unlock-liquidity.html">Unlock Liquidity Without Selling Your Investments</a>                <a href="income-tax-2025.html">Income-tax Act, 2025 Insights</a>
+              </div>
+            </div>
+          </div>
+          <a href="index.html#contact" class="nav-link">Contact</a>
+          <a href="about.html" class="nav-link">About</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="https://jerryjohnk.wealthmagic.in" target="_blank" rel="noopener noreferrer" class="btn-portal px-4 py-2 md:px-5 md:py-3 text-xs md:text-sm font-semibold">Client Portal</a>
+          <a href="riskprofile.html" class="hidden md:flex items-center gap-2 border border-slate-200 bg-white text-slate-900 px-5 py-3 rounded-full text-sm font-semibold hover:bg-slate-50 transition"><i data-lucide="layout-grid" class="w-4 h-4"></i>Risk Matrix</a>
+          <a href="calculators.html" class="hidden md:flex items-center gap-2 bg-slate-900 text-white px-5 py-3 rounded-full text-sm font-semibold hover:bg-slate-800 transition"><i data-lucide="calculator" class="w-4 h-4"></i>Calculator</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="lg:hidden bg-white">
+      <div class="px-6 py-5 flex flex-col gap-5 text-slate-700 font-medium">
+        <a href="index.html#home">Home</a>
+
+        <button type="button" class="mobile-collapse-btn flex items-center justify-between w-full py-2" aria-expanded="false" data-target="mobileServices">
+          <span>Services</span>
+          <i data-lucide="chevron-down" class="w-4 h-4"></i>
+        </button>
+        <div id="mobileServices" class="mobile-submenu hidden pl-4">
+          <button type="button" class="mobile-collapse-btn flex items-center justify-between w-full py-2" aria-expanded="false" data-target="mobileTaxation">
+            <span>Taxation Services</span>
+            <i data-lucide="chevron-down" class="w-4 h-4"></i>
+          </button>
+          <div id="mobileTaxation" class="mobile-submenu hidden pl-4">
+            <a href="nri-tax-advisory.html" class="block py-1">NRI Tax Advisory</a>
+            <a href="dtaa.html" class="block py-1">DTAA</a>
+            <a href="us-tax-implications-and-reporting-requirement.html" class="block py-1">US Tax Implications & Reporting</a>
+            <a href="cross-border-advisory.html" class="block py-1">Cross-Border Advisory</a>
+            <a href="estate-planning.html" class="block py-1">Estate Planning</a>
+          </div>
+
+          <button type="button" class="mobile-collapse-btn flex items-center justify-between w-full py-2" aria-expanded="false" data-target="mobileInvestment">
+            <span>Investment Services</span>
+            <i data-lucide="chevron-down" class="w-4 h-4"></i>
+          </button>
+          <div id="mobileInvestment" class="mobile-submenu hidden pl-4">
+            <button type="button" class="mobile-collapse-btn flex items-center justify-between w-full py-2" aria-expanded="false" data-target="mobileMutualFunds">
+              <span>Mutual Funds</span>
+              <i data-lucide="chevron-down" class="w-4 h-4"></i>
+            </button>
+            <div id="mobileMutualFunds" class="mobile-submenu hidden pl-4">
+              <a href="mutual-funds.html" class="block py-1">Mutual Funds</a>
+              <a href="sip.html" class="block py-1">SIP Investment</a>
+              <a href="lumpsum.html" class="block py-1">Lumpsum Investment</a>
+              <a href="wealth-management.html" class="block py-1">Wealth Management</a>
+            </div>
+            <a href="relationship-support.html" class="block py-1">Relationship Support</a>
+            <a href="gift-city-services.html" class="block py-1">Gift City Services</a>
+            <a href="portfolio-investment-services.html" class="block py-1">Portfolio Investment Services</a>
+          </div>
+</div>
+
+        <button type="button" class="mobile-collapse-btn flex items-center justify-between w-full py-2" aria-expanded="false" data-target="mobileInsights">
+          <span>Insights</span>
+          <i data-lucide="chevron-down" class="w-4 h-4"></i>
+        </button>
+        <div id="mobileInsights" class="mobile-submenu hidden pl-4">
+          <a href="preserve-legacy.html" class="block py-1">Preserve Your Legacy. Transfer Wealth Smoothly.</a>
+          <a href="unlock-liquidity.html" class="block py-1">Unlock Liquidity Without Selling Your Investments</a>
+          <a href="income-tax-2025.html" class="block py-1">Income-tax Act, 2025 Insights</a>
+        </div>
+
+        <a href="calculators.html">Calculators</a>
+        <a href="riskprofile.html">Risk Matrix</a>
+        <a href="index.html#faq">FAQs</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="about.html">About</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="pt-28">
+    <section class="min-h-[calc(100vh-7rem)] bg-slate-50 py-16">
+      <div class="max-w-5xl mx-auto px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <p class="uppercase tracking-[4px] text-sm text-slate-500 mb-5 metallic-heading ml-2 md:ml-4">Risk Profile Assessment</p>
+          <h1 class="text-4xl md:text-5xl font-bold text-slate-900">Discover Your Investment Risk Profile</h1>
+          <p class="mt-4 text-lg text-slate-600 max-w-3xl mx-auto">Answer six quick multiple-choice questions to understand the investment style that fits your goals, horizon, and comfort with market movements.</p>
+        </div>
+
+        <div class="rounded-[32px] border border-slate-200 bg-white shadow-[0_30px_80px_rgba(15,23,42,0.12)] p-8 md:p-12">
+          <div class="flex flex-col gap-6">
+            <div class="flex flex-col gap-2 lg:flex-row lg:items-start lg:justify-between lg:gap-4">
+              <div>
+                <div class="text-sm uppercase tracking-[3px] text-slate-500">Question <span id="question-number">1</span> of 6</div>
+                <h2 id="questionText" class="text-2xl md:text-3xl font-semibold text-slate-900"></h2>
+              </div>
+            </div>
+
+            <div id="options" class="grid gap-4"></div>
+            <p id="validationMsg" class="hidden text-sm text-rose-600">Please select an answer before continuing.</p>
+
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+              <button id="prevBtn" type="button" class="btn-outline px-6 py-3 rounded-full font-semibold text-slate-700 transition disabled:opacity-50 disabled:cursor-not-allowed">Previous</button>
+              <span id="progressIndicator" class="text-sm text-slate-500"></span>
+              <button id="nextBtn" type="button" class="btn-gold px-6 py-3 rounded-full font-semibold text-white transition">Next</button>
+            </div>
+
+            <div id="result" class="hidden rounded-3xl border border-slate-200 bg-slate-50 p-6 text-slate-700"></div>
+
+            <!-- Risk matrix panel removed per request; only quiz controls remain -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="emailModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/70 px-4 py-8">
+    <div class="w-full max-w-md rounded-[32px] bg-white p-8 shadow-2xl">
+      <div class="flex items-start justify-between gap-4 mb-6">
+        <div>
+          <h2 class="text-2xl font-semibold text-slate-900">Enter your email to receive the report</h2>
+          <p class="mt-2 text-sm text-slate-600">We will send the assessment report to your email.</p>
+        </div>
+        <button id="modalCloseBtn" type="button" class="text-slate-500 hover:text-slate-900">✕</button>
+      </div>
+      <div class="space-y-4">
+        <label class="block text-sm font-semibold text-slate-700">Full name</label>
+        <input id="nameInput" type="text" placeholder="Your full name" class="w-full rounded-3xl border border-slate-200 bg-slate-50 px-4 py-3 text-slate-900 outline-none focus:border-gold focus:ring-2 focus:ring-gold/20" />
+        <p id="nameError" class="hidden text-sm text-rose-600">Please enter your name.</p>
+
+        <label class="block text-sm font-semibold text-slate-700">PAN number</label>
+        <input id="panInput" type="text" maxlength="10" placeholder="ABCDE1234F" class="w-full rounded-3xl border border-slate-200 bg-slate-50 px-4 py-3 text-slate-900 outline-none focus:border-gold focus:ring-2 focus:ring-gold/20" />
+        <p id="panError" class="hidden text-sm text-rose-600">Please enter a valid PAN (e.g. ABCDE1234F).</p>
+        <p class="mt-1 text-xs sm:text-sm text-slate-600 flex flex-wrap gap-1">Not sure why we need this? <a href="#" id="panInfoLink" class="text-sky-600 hover:underline whitespace-nowrap">Why PAN?</a></p>
+
+        <label class="block text-sm font-semibold text-slate-700">Email address</label>
+        <input id="emailInput" type="email" placeholder="you@example.com" class="w-full rounded-3xl border border-slate-200 bg-slate-50 px-4 py-3 text-slate-900 outline-none focus:border-gold focus:ring-2 focus:ring-gold/20" />
+        <p id="emailError" class="hidden text-sm text-rose-600">Please enter a valid email address.</p>
+        <p id="emailStatus" class="hidden text-sm text-slate-600"></p>
+        <pre id="debugLog" class="hidden text-xs text-rose-600 bg-slate-100 p-2 rounded max-h-40 overflow-auto" aria-hidden="true"></pre>
+        <div class="flex justify-end gap-3 pt-2">
+          <button id="emailSubmitBtn" type="button" class="btn-gold px-6 py-3 rounded-full font-semibold text-white">Send Report</button>
+        </div>
+      </div>
+    </div>
+
+      <!-- PAN info modal -->
+      <div id="panInfoModal" class="fixed inset-0 z-60 hidden items-center justify-center bg-slate-950/70 px-4 py-8">
+        <div class="w-full max-w-lg rounded-[20px] bg-white p-6 shadow-2xl">
+          <div class="flex items-start justify-between gap-4 mb-4">
+            <div>
+              <h3 class="text-xl font-semibold text-slate-900">Why we ask for your PAN</h3>
+            </div>
+            <button id="panInfoCloseBtn" type="button" class="text-slate-500 hover:text-slate-900">✕</button>
+          </div>
+          <div class="prose text-slate-700">
+            <p>We request your PAN (Permanent Account Number) so we can include it in the official risk profile report and any related certified documents. Financial institutions and consultants often require PAN to verify identity and for regulatory or compliance purposes.</p>
+            <p><strong>How it is used:</strong> Your PAN will be inserted into the generated PDF or certification form. That document may need to be <em>printed and signed</em> (wet signature) or <em>digitally signed</em> before it can be accepted by your consultant or the investment provider.</p>
+            <p><strong>Privacy and safety:</strong> We include PAN only for report generation and compliance. It is not shared externally without your consent. If you prefer, you can review the generated document first and provide your signature directly to your consultant.</p>
+            <p><strong>Next steps:</strong> After the report is generated, please review the PDF, print and sign where indicated, or apply a legally valid digital signature before proceeding with any investment paperwork.</p>
+            <p>For details, please review our <a href="privacy.html" class="text-sky-600 hover:underline" target="_blank" rel="noopener noreferrer">Privacy Policy</a> and <a href="terms.html" class="text-sky-600 hover:underline" target="_blank" rel="noopener noreferrer">Terms &amp; Conditions</a>.</p>
+          </div>
+          <div class="flex justify-end mt-6">
+            <button id="panInfoGotItBtn" class="btn-gold px-5 py-2 rounded-full font-semibold text-white">Got it</button>
+          </div>
+        </div>
+      </div>
+  </div>
+
+  <footer class="bg-slate-950 text-slate-400 py-14 mt-12">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid lg:grid-cols-4 gap-10">
+        <div>
+          <h3 class="brand text-2xl text-white mb-5">NRI TAX & INVEST SERVICES</h3>
+          <p class="leading-relaxed">Premium financial advisory and institutional wealth strategy for Non-Resident Indians worldwide.</p>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-5">Services</h4>
+          <ul class="space-y-3">
+            <li>Wealth Management</li>
+            <li>NRI Tax Advisory</li>
+            <li>Cross-Border Structuring</li>
+            <li>Estate Planning</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-5">Contact</h4>
+          <ul class="space-y-3">
+            <li>info@nritaxconsultant.com</li>
+            <li></li>
+            <li>Kerala, India</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-5">Disclaimer</h4>
+          <p class="leading-relaxed text-sm">Mutual fund investments are subject to market risks, read all scheme related documents carefully.</p>          <a href="disclosures.html" class="footer-link mt-4 inline-block">Disclosures</a>
+        </div>
+      </div>
+      <div class="border-t border-slate-800 mt-12 pt-8 text-sm flex flex-col md:flex-row items-center justify-between gap-4">
+        <p>&copy; 2026 NRI TAX & INVEST SERVICES. All Rights Reserved.</p>
+        <div class="flex gap-6">
+          <a href="index.html" class="footer-link">Home</a>
+          <a href="index.html#contact" class="footer-link">Contact</a>
+          <a href="privacy.html" class="footer-link">Privacy Policy</a>
+          <a href="terms.html" class="footer-link">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+  <script>
+    const EMAILJS_SERVICE_ID = 'service_tqbdju5';
+    const EMAILJS_TEMPLATE_ID = 'template_qg2wpzd';
+    const EMAILJS_PUBLIC_KEY = 'ApdK0aBB7rRuy0J7d';
+
+    async function sendEmailJsMessage(templateParams) {
+      const endpoint = 'https://api.emailjs.com/api/v1.0/email/send';
+      const payload = {
+        service_id: EMAILJS_SERVICE_ID,
+        template_id: EMAILJS_TEMPLATE_ID,
+        user_id: EMAILJS_PUBLIC_KEY,
+        template_params: templateParams
+      };
+
+      const response = await fetch(endpoint, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(payload)
+      });
+
+      if (!response.ok) {
+        const text = await response.text().catch(() => null);
+        throw new Error(`EmailJS send failed: ${response.status} ${response.statusText}${text ? ' - ' + text : ''}`);
+      }
+
+      return await response.json().catch(() => ({ status: 'ok' }));
+    }
+
+    const quizData = [
+      {
+        question: 'In which of the following have you made the highest investment till date?',
+        options: ['Bank FDs, liquid funds, provident funds, cash and equivalents', 'Debt mutual funds, corporate bonds', 'Equity oriented mutual funds, stocks', 'Alternative assets such as commodities, real estate, currency, crypto']
+      },
+      {
+        question: 'What percentage of your monthly income do you save?',
+        options: ['Less than 10%', 'Between 10% and 25%', 'Between 25% and 50%', 'More than 50%']
+      },
+      {
+        question: 'What is your primary objective when making an investment decision?',
+        options: ['Protect capital and avoid losses', 'Generate steady income with moderate growth', 'Grow wealth with some market volatility', 'Maximize long-term returns and accept higher risk']
+      },
+      {
+        question: 'You have inherited a sizeable amount recently: how would you invest it?',
+        options: ['Deposit into a bank or invest in liquid funds', 'Invest entirely into fixed income', 'Invest majorly into equity & rest into fixed income', 'Invest entirely into equities']
+      },
+      {
+        question: 'Suppose you had invested in equity stocks & the equity markets fell by 20%, how would you respond?',
+        options: ['Sell everything & proceed to a conservative portfolio', 'Sell some investments and continue to hold the rest', 'Hold on to your investment', 'Invest more in this portfolio']
+      },
+      {
+        question: 'Which of the following age brackets do you currently fall in?',
+        options: ['Above 60 years of age', 'Between 45 and 60 years of age', 'Between 30 and 45 years of age', 'Less than 30 years of age']
+      }
+    ];
+
+    const state = {
+      currentIndex: 0,
+      selectedAnswers: Array(quizData.length).fill(null)
+    };
+
+    const questionText = document.getElementById('questionText');
+    const optionsContainer = document.getElementById('options');
+    const validationMsg = document.getElementById('validationMsg');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const progressIndicator = document.getElementById('progressIndicator');
+    const questionNumber = document.getElementById('question-number');
+    const resultBox = document.getElementById('result');
+    const emailModal = document.getElementById('emailModal');
+    const emailInput = document.getElementById('emailInput');
+    const nameInput = document.getElementById('nameInput');
+    const panInput = document.getElementById('panInput');
+    const nameError = document.getElementById('nameError');
+    const panError = document.getElementById('panError');
+    const emailError = document.getElementById('emailError');
+    const emailStatus = document.getElementById('emailStatus');
+    const emailSubmitBtn = document.getElementById('emailSubmitBtn');
+    const modalCloseBtn = document.getElementById('modalCloseBtn');
+    let currentReportPdfDataUrl = '';
+
+    function buildAnswerSummaryBrief() {
+      return state.selectedAnswers.map((a, i) => `Q${i+1}:${a!==null? (a+1):'N'} `).join('');
+    }
+
+    function renderQuestion() {
+      const currentQuestion = quizData[state.currentIndex];
+      questionNumber.textContent = state.currentIndex + 1;
+      questionText.textContent = currentQuestion.question;
+      progressIndicator.textContent = `Question ${state.currentIndex + 1} of ${quizData.length}`;
+      resultBox.classList.add('hidden');
+      validationMsg.classList.add('hidden');
+      emailError.classList.add('hidden');
+
+      optionsContainer.innerHTML = currentQuestion.options.map((option, index) => {
+        const isChecked = state.selectedAnswers[state.currentIndex] === index;
+        return `
+          <label class="quiz-option flex items-center gap-4 rounded-3xl border border-slate-200 p-4 text-left transition hover:border-gold cursor-pointer ${isChecked ? 'bg-slate-100 text-slate-900 border-gold' : 'bg-white text-slate-700'}">
+            <input type="radio" name="riskOption" value="${index}" ${isChecked ? 'checked' : ''} class="h-5 w-5 accent-gold text-gold border-slate-300 bg-white focus:ring-gold" />
+            <span class="block text-sm font-semibold">${option}</span>
+          </label>
+        `;
+      }).join('');
+
+      prevBtn.disabled = state.currentIndex === 0;
+      nextBtn.textContent = state.currentIndex === quizData.length - 1 ? 'Finish' : 'Next';
+    }
+
+    optionsContainer.addEventListener('change', event => {
+      const input = event.target.closest('input[name="riskOption"]');
+      if (!input) return;
+      const selectedIndex = Number(input.value);
+      state.selectedAnswers[state.currentIndex] = selectedIndex;
+      validationMsg.classList.add('hidden');
+      renderQuestion();
+    });
+
+    function getTotalScore() {
+      return state.selectedAnswers.reduce((total, selected) => {
+        return total + (selected !== null ? (selected + 1) * 10 : 0);
+      }, 0);
+    }
+
+    function getRiskCategory(score) {
+      if (score >= 60 && score <= 95) return 'Very Conservative';
+      if (score >= 96 && score <= 131) return 'Conservative';
+      if (score >= 132 && score <= 167) return 'Moderate';
+      if (score >= 168 && score <= 203) return 'Aggressive';
+      if (score >= 204 && score <= 240) return 'Very Aggressive';
+      return 'Unclassified';
+    }
+
+    function getRiskAdvice(profile) {
+      switch (profile) {
+        case 'Very Conservative':
+          return 'You prefer capital preservation and minimal volatility. Your portfolio should focus on fixed-income instruments, liquid reserves, and high-quality debt to protect principal while generating modest returns.';
+        case 'Conservative':
+          return 'You value stability and steady income, with a smaller allocation to growth assets. A portfolio of bonds, balanced debt funds, and a modest exposure to equities may suit your comfort level.';
+        case 'Moderate':
+          return 'You are open to balanced growth and can tolerate moderate market swings. A mix of equities, debt, and alternative assets can help you pursue reasonable returns while managing risk.';
+        case 'Aggressive':
+          return 'You seek strong growth and accept higher volatility. A larger allocation to equities, growth-oriented mutual funds, and selective alternative opportunities can align with your objectives.';
+        case 'Very Aggressive':
+          return 'You are comfortable with high volatility and long-term growth focus. Your portfolio may include equities, equity funds, and higher-risk alternatives, with a strong emphasis on long-term value creation.';
+        default:
+          return 'Your score falls outside standard categories. Please consult an adviser for a customised assessment based on your financial situation.';
+      }
+    }
+
+    function buildReportHtml(answers, category) {
+      const reportDate = new Date().toLocaleDateString('en-GB', {
+        day: '2-digit',
+        month: 'long',
+        year: 'numeric'
+      });
+
+      const lines = [
+        `Date: ${reportDate}`,
+        `Risk Profile Report`,
+        `Risk category: ${category}`,
+        `Risk advice: ${getRiskAdvice(category)}`,
+        '',
+        'Question-by-question summary:'
+      ];
+
+      answers.forEach((answer, index) => {
+        const question = quizData[index]?.question || `Question ${index + 1}`;
+        const selectedText = answer !== null && quizData[index]?.options?.[answer]
+          ? quizData[index].options[answer]
+          : 'No answer selected';
+        const marks = answer !== null ? (answer + 1) * 10 : 0;
+
+        lines.push(`Q${index + 1}: ${question}`);
+        lines.push(`Selected answer: ${selectedText}`);
+        lines.push(`Marks: ${marks}`);
+        lines.push('');
+      });
+
+      return lines.join('\n');
+    }
+
+    // Build a concise plain-text summary for the report (no questions)
+    function buildReportSummaryHtml(category) {
+      const advice = getRiskAdvice(category).replace(/\s+/g, ' ').trim();
+      return advice;
+    }
+
+    // Keep a second plain-text alias for templates if needed
+    function buildReportSummaryPlainText(category) {
+      return buildReportSummaryHtml(category);
+    }
+
+    function getPlaceholderValues(category, recipientName = '', recipientPan = '') {
+      const answers = state.selectedAnswers.map((answer, index) => {
+        // For PDF client-response column we only need the option letter (A/B/C/D)
+        // If no answer, return a dash to make it visible on the PDF
+        const letters = ['A', 'B', 'C', 'D'];
+        if (answer === null || answer === undefined) return '-';
+        return letters[answer] || '-';
+      });
+
+      return {
+        DATE: new Date().toLocaleDateString('en-GB'),
+        DATE_1: new Date().toLocaleDateString('en-GB'),
+        IRINJALAKUDA: 'IRINJALAKUDA',
+        NAME: recipientName || '',
+        PAN: recipientPan || '',
+        RISK_CATEGORY: category,
+        TOTAL_SCORE: getTotalScore().toString(),
+        Q1: answers[0] || '',
+        Q2: answers[1] || '',
+        Q3: answers[2] || '',
+        Q4: answers[3] || '',
+        Q5: answers[4] || '',
+        Q6: answers[5] || '',
+        Q1_SCORE: state.selectedAnswers[0] !== null && state.selectedAnswers[0] !== undefined ? ((state.selectedAnswers[0] + 1) * 10).toString() : '',
+        Q2_SCORE: state.selectedAnswers[1] !== null && state.selectedAnswers[1] !== undefined ? ((state.selectedAnswers[1] + 1) * 10).toString() : '',
+        Q3_SCORE: state.selectedAnswers[2] !== null && state.selectedAnswers[2] !== undefined ? ((state.selectedAnswers[2] + 1) * 10).toString() : '',
+        Q4_SCORE: state.selectedAnswers[3] !== null && state.selectedAnswers[3] !== undefined ? ((state.selectedAnswers[3] + 1) * 10).toString() : '',
+        Q5_SCORE: state.selectedAnswers[4] !== null && state.selectedAnswers[4] !== undefined ? ((state.selectedAnswers[4] + 1) * 10).toString() : '',
+        Q6_SCORE: state.selectedAnswers[5] !== null && state.selectedAnswers[5] !== undefined ? ((state.selectedAnswers[5] + 1) * 10).toString() : ''
+      };
+    }
+
+    async function loadTemplateBytes() {
+      const templateUrl = new URL('./risk.pdf', window.location.href).href;
+      const response = await fetch(templateUrl);
+      if (!response.ok) {
+        throw new Error(`Unable to load risk.pdf template (${response.status} ${response.statusText})`);
+      }
+      return await response.arrayBuffer();
+    }
+
+    function getTemplateFieldPositions() {
+      return {
+        NAME: [
+          { page: 0, x: 30, y: 163.5, width: 260, height: 14 }
+        ],
+        PAN: [
+          { page: 0, x: 253, y: 163.5, width: 170, height: 14 }
+        ],
+        DATE: [
+          { page: 0, x: 440, y: 733.1, width: 120, height: 14 }
+        ],
+        DATE_1: [
+          { page: 1, x: 49, y: 91, width: 120, height: 14, fontSize: 8.5 }
+        ],
+        IRINJALAKUDA: [
+          { page: 1, x: 32, y: 108, width: 180, height: 14, fontSize: 8.5 }
+        ],
+        RISK_CATEGORY: [
+          { page: 1, x: 170, y: 522, width: 185, height: 14 }
+        ],
+        TOTAL_SCORE: [
+          { page: 1, x: 215, y: 546, width: 60, height: 14 }
+        ],
+        Q1: [
+          { page: 0, x: 470, y: 649.17, width: 40, height: 14 },
+          { page: 1, x: 342, y: 700.42, width: 40, height: 14 }
+        ],
+        Q2: [
+          { page: 0, x: 470, y: 569.17, width: 40, height: 14 },
+          { page: 1, x: 342, y: 674.17, width: 40, height: 14 }
+        ],
+        Q3: [
+          { page: 0, x: 470, y: 499.17, width: 40, height: 14 },
+          { page: 1, x: 342, y: 647.92, width: 40, height: 14 }
+        ],
+        Q4: [
+          { page: 0, x: 470, y: 419.17, width: 40, height: 14 },
+          { page: 1, x: 342, y: 621.67, width: 40, height: 14 }
+        ],
+        Q5: [
+          { page: 0, x: 470, y: 339.17, width: 40, height: 14 },
+          { page: 1, x: 342, y: 595.42, width: 40, height: 14 }
+        ],
+        Q6: [
+          { page: 0, x: 470, y: 259.17, width: 40, height: 14 },
+          { page: 1, x: 342, y: 569.17, width: 40, height: 14 }
+        ],
+        Q1_SCORE: [
+          { page: 1, x: 455, y: 701.42, width: 40, height: 14 }
+        ],
+        Q2_SCORE: [
+          { page: 1, x: 455, y: 675.17, width: 40, height: 14 }
+        ],
+        Q3_SCORE: [
+          { page: 1, x: 455, y: 648.92, width: 40, height: 14 }
+        ],
+        Q4_SCORE: [
+          { page: 1, x: 455, y: 624.67, width: 40, height: 14 }
+        ],
+        Q5_SCORE: [
+          { page: 1, x: 455, y: 598.42, width: 40, height: 14 }
+        ],
+        Q6_SCORE: [
+          { page: 1, x: 455, y: 572.17, width: 40, height: 14 }
+        ]
+      };
+    }
+
+    async function overlayPlaceholderValues(pdfDoc, placeholderValues, positions) {
+      const helveticaFont = await pdfDoc.embedFont(PDFLib.StandardFonts.Helvetica);
+      const pageCount = pdfDoc.getPageCount();
+
+      Object.entries(placeholderValues).forEach(([key, value]) => {
+        const entries = positions[key];
+        if (!entries || value == null || value === '') return;
+        const items = Array.isArray(entries) ? entries : [entries];
+
+        items.forEach(found => {
+          if (typeof found.page !== 'number' || found.page < 0 || found.page >= pageCount) {
+            console.warn(`Skipping field ${key}: invalid page index ${found.page} (pageCount=${pageCount})`);
+            return;
+          }
+
+          try {
+            const page = pdfDoc.getPage(found.page);
+            const wrappedText = Array.isArray(value) ? value.join('\n') : String(value);
+
+            // Choose font size and initial draw positions
+            let fontSize = found.fontSize || 12;
+            let drawX = found.x;
+            let drawY = found.y - (found.height / 4);
+
+            // Compute text width and center inside the field
+            const textWidth = helveticaFont.widthOfTextAtSize(wrappedText, fontSize);
+            drawX = found.x + Math.max(0, (found.width - textWidth) / 2);
+            drawY = found.y - (found.height / 2) + (fontSize / 2);
+
+            // Draw a very small background rectangle only if text would overlap grid lines
+            if (found.width > textWidth + 8) {
+              const rectX = drawX - 4;
+              const rectY = drawY - (fontSize * 0.25);
+              page.drawRectangle({ x: rectX, y: rectY, width: textWidth + 8, height: fontSize + 4, color: PDFLib.rgb(1,1,1) });
+            }
+
+            page.drawText(wrappedText, { x: drawX, y: drawY, size: fontSize, font: helveticaFont, color: PDFLib.rgb(0,0,0) });
+          } catch (err) {
+            console.error(`Failed to render field ${key} on page ${found.page}:`, err);
+            appendDebug(`Failed to render field ${key} on page ${found.page}: ${err && err.message ? err.message : String(err)}`);
+          }
+        });
+      });
+    }
+
+    function appendDebug(msg) {
+      try {
+        // Keep debug output in the browser console only to avoid showing
+        // the on-page red debug panel to end users.
+        console.log(msg);
+      } catch (e) {
+        console.log('appendDebug failed', e);
+      }
+    }
+
+    async function generateReportPdf(category, recipientName = '', recipientPan = '') {
+      try {
+        const templateBytes = await loadTemplateBytes();
+        const placeholderValues = getPlaceholderValues(category, recipientName, recipientPan);
+        const positions = getTemplateFieldPositions();
+        const pdfDoc = await PDFLib.PDFDocument.load(templateBytes);
+
+        await overlayPlaceholderValues(pdfDoc, placeholderValues, positions);
+
+        if (typeof pdfDoc.saveAsBase64 === 'function') {
+          return await pdfDoc.saveAsBase64({ dataUri: true });
+        }
+
+        const bytes = await pdfDoc.save();
+        let binary = '';
+        const uint8 = new Uint8Array(bytes);
+        for (let i = 0; i < uint8.length; i += 1) {
+          binary += String.fromCharCode(uint8[i]);
+        }
+        return `data:application/pdf;base64,${btoa(binary)}`;
+      } catch (error) {
+        console.error('Report generation failed:', error);
+        throw new Error(`Report generation failed: ${error.message || error}`);
+      }
+    }
+
+    // GAS endpoint to save PDF to Drive and return link (set this after deployment)
+    const GAS_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzsQ3iDW4QQwcP6er5_-zoWVjtdh4devRqd6fuKyDovkP45Mt_58u3qcSW9ItmKlzw/exec';
+    const GAS_REPORT_FOLDER_ID = '1QjZDQaf_7mpjMxnMQbfqprjtye6T06Xb';
+
+    async function createDrivePdf(reportHtml, folderId, recipientEmail, recipientName = null, panNumber = null, sendEmail = false, reportPdfDataUrl = null) {
+      if (!GAS_ENDPOINT || GAS_ENDPOINT.includes('PASTE_YOUR')) return { status: 'error', message: 'no-endpoint' };
+
+      // If the page is loaded from the local filesystem (file://), browsers may block
+      // cross-origin requests to Apps Script. Detect this early and return a friendly error.
+      try {
+        if (typeof window !== 'undefined' && window.location && window.location.protocol === 'file:') {
+          appendDebug('Refusing to call GAS from file:// origin. Serve site over HTTP.');
+          return { status: 'error', message: 'client-origin-file' };
+        }
+      } catch (e) {
+        // ignore
+      }
+      try {
+        const payload = {
+          html: reportHtml,
+          subject: 'Risk Profile Report',
+          link: window.location.href,
+          folderId: folderId || GAS_REPORT_FOLDER_ID,
+          sendEmail: sendEmail,
+          email: recipientEmail,
+          name: recipientName || null,
+          pan: panNumber || null,
+          pdfFilename: 'risk.pdf'
+        };
+
+        // Avoid sending oversized base64 PDFs to GAS (can hit request size limits).
+        const pdfString = reportPdfDataUrl || '';
+        if (pdfString && typeof pdfString === 'string') {
+          try {
+            const approxBytes = pdfString.length * 0.75; // base64 -> approx bytes
+            console.log('Approx PDF payload size (bytes):', approxBytes);
+            appendDebug(`Approx PDF payload size (bytes): ${approxBytes}`);
+            // If PDF more than ~350KB, skip sending base64 and let GAS convert HTML -> PDF.
+            if (approxBytes < 350000) {
+              payload.pdfDataUrl = pdfString;
+            } else {
+              appendDebug('PDF too large for direct upload; sending HTML for server-side conversion.');
+            }
+          } catch (szErr) {
+            console.warn('Failed to compute pdf size, sending without pdfDataUrl fallback', szErr);
+          }
+        }
+
+        async function postPayload(bodyPayload) {
+          console.log('Sending report payload to GAS endpoint', GAS_ENDPOINT, bodyPayload);
+          appendDebug(`Sending report payload to GAS endpoint ${GAS_ENDPOINT}`);
+          appendDebug(`Payload: ${JSON.stringify(Object.assign({}, bodyPayload, { html: '[omitted-html]' }), null, 2)}`);
+
+          const res = await fetch(GAS_ENDPOINT, {
+            method: 'POST',
+            mode: 'cors',
+            redirect: 'follow',
+            headers: {
+              // Use a simple content type so the browser does not issue a CORS preflight OPTIONS request.
+              // Apps Script web apps often do not reliably handle preflight requests for custom JSON mime types.
+              'Content-Type': 'text/plain;charset=UTF-8',
+              'Accept': 'application/json'
+            },
+            body: JSON.stringify(bodyPayload)
+          });
+
+          const text = await res.text().catch(() => null);
+          appendDebug(`GAS response status: ${res.status} ${res.statusText}`);
+          appendDebug(`GAS response text: ${text ? text.substring(0, 2000) : '<empty>'}`);
+          let json = null;
+          try {
+            json = text ? JSON.parse(text) : null;
+          } catch (parseErr) {
+            // leave json null
+          }
+
+          if (!res.ok) {
+            const errMsg = json && json.message ? json.message : (text || `${res.status} ${res.statusText}`);
+            console.error('GAS responded with error:', res.status, res.statusText, errMsg);
+            appendDebug(`GAS responded with error ${res.status} ${res.statusText}: ${errMsg}`);
+            return { status: 'error', message: `Server error: ${res.status} ${res.statusText} - ${errMsg}` };
+          }
+
+          if (json) {
+            appendDebug(`GAS response parsed JSON: ${JSON.stringify(json)}`);
+            return json;
+          }
+
+          return { status: 'ok', raw: text };
+        }
+
+        let result = await postPayload(payload);
+        if (result && result.status === 'success') {
+          appendDebug('Normalizing GAS response status from success to ok.');
+          result.status = 'ok';
+        }
+        if (result && result.status === 'error' && payload.pdfDataUrl) {
+          appendDebug('Retrying send without pdfDataUrl to avoid upload or CORS issues.');
+          delete payload.pdfDataUrl;
+          result = await postPayload(payload);
+          if (result && result.status === 'success') {
+            appendDebug('Normalizing GAS response status from success to ok after retry.');
+            result.status = 'ok';
+          }
+        }
+        return result;
+      } catch (err) {
+        const msg = err && err.message ? err.message : String(err);
+        appendDebug(`createDrivePdf failed: ${msg}`);
+        console.error('createDrivePdf error', err);
+        // If fetch failed due to network/CORS, provide a clearer hint
+        if (msg === 'Failed to fetch' || msg === 'NetworkError when attempting to fetch resource.') {
+          return { status: 'error', message: 'network-or-cors' };
+        }
+        return { status: 'error', message: msg };
+      }
+    }
+
+    async function sendRiskReport(email, name, pan) {
+      const category = getRiskCategory(getTotalScore());
+      // Use concise HTML summary for server/email (no question-by-question content)
+      const reportHtml = buildReportSummaryHtml(category);
+      const reportPlain = buildReportSummaryPlainText(category);
+      let reportPdfDataUrl = null;
+
+      try {
+        reportPdfDataUrl = await generateReportPdf(category, name, pan);
+      } catch (err) {
+        appendDebug(`Client PDF generation failed, falling back to server-side conversion: ${err && err.message ? err.message : String(err)}`);
+      }
+
+      // Save PDF to GAS Drive and get link
+      const gasResult = await createDrivePdf(reportHtml, GAS_REPORT_FOLDER_ID, email, name, pan, false, reportPdfDataUrl);
+      if (!gasResult || gasResult.status !== 'ok') {
+        const errMsg = gasResult && gasResult.message ? gasResult.message : 'Unable to save report to Drive.';
+        appendDebug(`GAS PDF save failed: ${errMsg}`);
+        throw new Error(errMsg);
+      }
+
+      // Extract drive link from GAS response
+      const reportDriveLink = gasResult.link || '';
+      appendDebug(`Report saved to Drive: ${reportDriveLink}`);
+
+      // Send email via EmailJS
+      try {
+        const emailResult = await sendEmailJsMessage({
+          to_email: email,
+          to_name: name,
+          recipient_name: name,
+          recipient_email: email,
+          recipient_pan: pan,
+          report_drive_link: reportDriveLink,
+          report_html: reportHtml,
+          report_text: reportPlain,
+          risk_category: category,
+          message: `Your risk profile report is ready. Click the link to access it.`
+        });
+        appendDebug(`Email sent successfully via EmailJS: ${emailResult.status || 'ok'}`);
+        return { status: 'ok', message: 'Report saved and email sent', link: reportDriveLink };
+      } catch (emailErr) {
+        const emailMsg = emailErr && emailErr.message ? emailErr.message : String(emailErr);
+        appendDebug(`EmailJS send failed: ${emailMsg}`);
+        throw new Error(`Email send failed: ${emailMsg}`);
+      }
+    }
+
+    function openEmailModal() {
+      nameInput.value = '';
+      panInput.value = '';
+      emailInput.value = '';
+      nameError.classList.add('hidden');
+      panError.classList.add('hidden');
+      emailError.classList.add('hidden');
+      emailStatus.classList.add('hidden');
+      emailStatus.textContent = '';
+      emailSubmitBtn.disabled = false;
+      emailSubmitBtn.textContent = 'Send Report';
+      emailModal.classList.remove('hidden');
+      emailModal.classList.add('flex');
+      nameInput.focus();
+    }
+
+    function closeEmailModal() {
+      emailModal.classList.add('hidden');
+      emailModal.classList.remove('flex');
+      nameError.classList.add('hidden');
+      panError.classList.add('hidden');
+      emailError.classList.add('hidden');
+      emailStatus.classList.add('hidden');
+      emailStatus.textContent = '';
+    }
+
+    // Risk Matrix functionality removed — only quiz navigation remains
+
+    prevBtn.addEventListener('click', () => {
+      if (state.currentIndex <= 0) return;
+      state.currentIndex -= 1;
+      renderQuestion();
+    });
+
+    nextBtn.addEventListener('click', async () => {
+      if (state.selectedAnswers[state.currentIndex] === null) {
+        validationMsg.textContent = 'Please choose an option before moving on.';
+        validationMsg.classList.remove('hidden');
+        return;
+      }
+
+      if (state.currentIndex === quizData.length - 1) {
+        openEmailModal();
+        emailStatus.textContent = 'Ready to send your report. The PDF will be generated on the server.';
+        emailStatus.classList.remove('hidden');
+        emailSubmitBtn.disabled = false;
+        emailSubmitBtn.textContent = 'Send Report';
+        currentReportPdfDataUrl = null;
+        return;
+      }
+
+      state.currentIndex += 1;
+      renderQuestion();
+    });
+
+    emailSubmitBtn.addEventListener('click', async () => {
+      const name = nameInput.value.trim();
+      const pan = (panInput.value || '').trim().toUpperCase();
+      const email = emailInput.value.trim();
+
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      const panPattern = /^[A-Z]{5}[0-9]{4}[A-Z]$/;
+
+      let hasError = false;
+      if (!name) {
+        nameError.classList.remove('hidden');
+        hasError = true;
+      } else {
+        nameError.classList.add('hidden');
+      }
+
+      if (!pan || !panPattern.test(pan)) {
+        panError.classList.remove('hidden');
+        hasError = true;
+      } else {
+        panError.classList.add('hidden');
+      }
+
+      if (!email || !emailPattern.test(email)) {
+        emailError.textContent = 'Please enter a valid email address.';
+        emailError.classList.remove('hidden');
+        hasError = true;
+      } else {
+        emailError.classList.add('hidden');
+      }
+
+      if (hasError) return;
+
+      emailStatus.textContent = 'Sending report...';
+      emailStatus.classList.remove('hidden');
+      emailSubmitBtn.disabled = true;
+      emailSubmitBtn.textContent = 'Sending...';
+
+      try {
+        await sendRiskReport(email, name, pan);
+        closeEmailModal();
+        showResults(email, name, pan);
+      } catch (error) {
+        const message = error && (error.message || error.text) ? (error.message || error.text) : String(error);
+        emailStatus.textContent = `Send failed: ${message}`;
+        emailSubmitBtn.disabled = false;
+        emailSubmitBtn.textContent = 'Send Report';
+      }
+    });
+
+    emailInput.addEventListener('keydown', event => {
+      if (event.key === 'Enter') {
+        event.preventDefault();
+        emailSubmitBtn.click();
+      }
+    });
+
+    nameInput.addEventListener('keydown', event => {
+      if (event.key === 'Enter') {
+        event.preventDefault();
+        emailSubmitBtn.click();
+      }
+    });
+
+    panInput.addEventListener('keydown', event => {
+      if (event.key === 'Enter') {
+        event.preventDefault();
+        emailSubmitBtn.click();
+      }
+    });
+
+    modalCloseBtn.addEventListener('click', closeEmailModal);
+
+    // PAN info modal handlers
+    const panInfoLink = document.getElementById('panInfoLink');
+    const panInfoModal = document.getElementById('panInfoModal');
+    const panInfoCloseBtn = document.getElementById('panInfoCloseBtn');
+    const panInfoGotItBtn = document.getElementById('panInfoGotItBtn');
+
+    function openPanInfoModal(e) {
+      if (e) e.preventDefault();
+      if (!panInfoModal) return;
+      panInfoModal.classList.remove('hidden');
+      panInfoModal.classList.add('flex');
+    }
+
+    function closePanInfoModal() {
+      if (!panInfoModal) return;
+      panInfoModal.classList.add('hidden');
+      panInfoModal.classList.remove('flex');
+    }
+
+    if (panInfoLink) panInfoLink.addEventListener('click', openPanInfoModal);
+    if (panInfoCloseBtn) panInfoCloseBtn.addEventListener('click', closePanInfoModal);
+    if (panInfoGotItBtn) panInfoGotItBtn.addEventListener('click', closePanInfoModal);
+
+    // Close PAN modal when clicking outside the content
+    if (panInfoModal) {
+      panInfoModal.addEventListener('click', (ev) => {
+        if (ev.target === panInfoModal) closePanInfoModal();
+      });
+    }
+
+    function showResults(email, name, pan) {
+      resultBox.innerHTML = `
+        <h3 class="text-xl font-semibold text-slate-900 mb-3">Report Sent</h3>
+        <p class="text-slate-600 mb-4">Thank you. Your risk profile report has been emailed to you along with a PDF attachment.</p>
+        <div class="rounded-3xl border border-slate-200 bg-slate-50 p-4 mb-4 text-slate-700">
+          <p class="font-semibold mb-2">Email sent to</p>
+          <p>${email}</p>
+        </div>
+      `;
+      resultBox.classList.remove('hidden');
+      window.scrollTo({ top: resultBox.offsetTop - 160, behavior: 'smooth' });
+    }
+
+    renderQuestion();
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

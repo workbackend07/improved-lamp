@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <link rel="icon" href="nrilogo2.png" type="image/png">
+  <meta name="theme-color" content="#071c34" />
+  <title>Mutual Funds | NRI TAX & INVEST SERVICES</title>
+  <meta name="description" content="Mutual fund advisory for NRIs. Discover diversified fund solutions and portfolio construction for long-term growth." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="fixed top-0 left-0 w-full z-50 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <div class="flex items-center gap-4">
+          <button id="menuBtn" aria-controls="mobileMenu" aria-expanded="false" aria-label="Toggle menu" class="lg:hidden text-slate-800">
+            <i data-lucide="menu"></i>
+          </button>
+          <div><a href="index.html#home" class="brand-logo-link"><img src="nrilogo1.png" alt="NRI Logo" class="brand-icon"><img src="nri1.png" alt="NRI Tax & Invest Services" class="brand-logo"></a>
+          </div>
+        </div>
+
+        <nav class="hidden lg:flex items-center gap-10 text-sm font-medium text-slate-700">
+          <a href="index.html#home" class="nav-link">Home</a>
+          <div class="services-menu">
+            <a href="index.html#services" class="nav-link">Services</a>
+            <div class="services-dropdown services-dropdown-columns">
+              <div class="services-dropdown-group">
+                <h3>Taxation Services</h3>
+                <a href="nri-tax-advisory.html">NRI Tax Advisory</a>
+                <a href="dtaa.html">DTAA</a>
+                <a href="us-tax-implications-and-reporting-requirement.html">US Tax Implications & Reporting</a>
+                <a href="cross-border-advisory.html">Cross-Border Advisory</a>
+                <a href="estate-planning.html">Estate Planning</a>
+                
+              </div>
+              <div class="services-dropdown-group">
+                <h3>Investment Services</h3>
+                <div class="nested-dropdown-parent">
+                  <a href="mutual-funds.html" class="nested-menu-trigger">Mutual Funds</a>
+                  <div class="nested-dropdown">
+                    <a href="sip.html">SIP Investment</a>
+                    <a href="lumpsum.html">Lumpsum Investment</a>
+                    <a href="wealth-management.html">Wealth Management</a>
+                  </div>
+                </div>
+                <a href="relationship-support.html">Relationship Support</a>
+                <a href="gift-city-services.html">Gift City Services</a>
+                <a href="portfolio-investment-services.html">Portfolio Investment Services</a>
+              </div>
+            </div>
+          </div>
+          <div class="services-menu">
+            <a href="index.html#insights" class="nav-link">Insights</a>
+            <div class="services-dropdown">
+              <div class="services-dropdown-group">
+                <a href="preserve-legacy.html">Preserve Your Legacy. Transfer Wealth Smoothly.</a>                <a href="unlock-liquidity.html">Unlock Liquidity Without Selling Your Investments</a>                <a href="income-tax-2025.html">Income-tax Act, 2025 Insights</a>
+              </div>
+            </div>
+          </div>
+          <a href="index.html#contact" class="nav-link">Contact</a>
+          <a href="about.html" class="nav-link">About</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="https://jerryjohnk.wealthmagic.in" target="_blank" rel="noopener noreferrer" class="btn-portal px-4 py-2 md:px-5 md:py-3 text-xs md:text-sm font-semibold">Client Portal</a>
+          <a href="riskprofile.html" class="hidden md:flex items-center gap-2 border border-slate-200 bg-white text-slate-900 px-5 py-3 rounded-full text-sm font-semibold hover:bg-slate-50 transition"><i data-lucide="layout-grid" class="w-4 h-4"></i>Risk Matrix</a>
+          <a href="calculators.html" class="hidden md:flex items-center gap-2 bg-slate-900 text-white px-5 py-3 rounded-full text-sm font-semibold hover:bg-slate-800 transition"><i data-lucide="calculator" class="w-4 h-4"></i>Calculator</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="lg:hidden bg-white">
+      <div class="px-6 py-5 flex flex-col gap-5 text-slate-700 font-medium">
+        <a href="index.html#home">Home</a>
+
+        <button type="button" class="mobile-collapse-btn flex items-center justify-between w-full py-2" aria-expanded="false" data-target="mobileServices">
+          <span>Services</span>
+          <i data-lucide="chevron-down" class="w-4 h-4"></i>
+        </button>
+        <div id="mobileServices" class="mobile-submenu hidden pl-4">
+          <button type="button" class="mobile-collapse-btn flex items-center justify-between w-full py-2" aria-expanded="false" data-target="mobileTaxation">
+            <span>Taxation Services</span>
+            <i data-lucide="chevron-down" class="w-4 h-4"></i>
+          </button>
+          <div id="mobileTaxation" class="mobile-submenu hidden pl-4">
+            <a href="nri-tax-advisory.html" class="block py-1">NRI Tax Advisory</a>
+            <a href="dtaa.html" class="block py-1">DTAA</a>
+            <a href="us-tax-implications-and-reporting-requirement.html" class="block py-1">US Tax Implications & Reporting</a>
+            <a href="cross-border-advisory.html" class="block py-1">Cross-Border Advisory</a>
+            <a href="estate-planning.html" class="block py-1">Estate Planning</a>
+          </div>
+
+          <button type="button" class="mobile-collapse-btn flex items-center justify-between w-full py-2" aria-expanded="false" data-target="mobileInvestment">
+            <span>Investment Services</span>
+            <i data-lucide="chevron-down" class="w-4 h-4"></i>
+          </button>
+          <div id="mobileInvestment" class="mobile-submenu hidden pl-4">
+            <button type="button" class="mobile-collapse-btn flex items-center justify-between w-full py-2" aria-expanded="false" data-target="mobileMutualFunds">
+              <span>Mutual Funds</span>
+              <i data-lucide="chevron-down" class="w-4 h-4"></i>
+            </button>
+            <div id="mobileMutualFunds" class="mobile-submenu hidden pl-4">
+              <a href="mutual-funds.html" class="block py-1">Mutual Funds</a>
+              <a href="sip.html" class="block py-1">SIP Investment</a>
+              <a href="lumpsum.html" class="block py-1">Lumpsum Investment</a>
+              <a href="wealth-management.html" class="block py-1">Wealth Management</a>
+            </div>
+            <a href="relationship-support.html" class="block py-1">Relationship Support</a>
+            <a href="gift-city-services.html" class="block py-1">Gift City Services</a>
+            <a href="portfolio-investment-services.html" class="block py-1">Portfolio Investment Services</a>
+          </div>
+</div>
+
+        <button type="button" class="mobile-collapse-btn flex items-center justify-between w-full py-2" aria-expanded="false" data-target="mobileInsights">
+          <span>Insights</span>
+          <i data-lucide="chevron-down" class="w-4 h-4"></i>
+        </button>
+        <div id="mobileInsights" class="mobile-submenu hidden pl-4">
+          <a href="preserve-legacy.html" class="block py-1">Preserve Your Legacy. Transfer Wealth Smoothly.</a>
+          <a href="unlock-liquidity.html" class="block py-1">Unlock Liquidity Without Selling Your Investments</a>
+          <a href="income-tax-2025.html" class="block py-1">Income-tax Act, 2025 Insights</a>
+        </div>
+
+        <a href="calculators.html">Calculators</a>
+        <a href="riskprofile.html">Risk Matrix</a>
+        <a href="index.html#faq">FAQs</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="about.html">About</a>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" class="pt-28 section-space bg-slate-50">
+    <section class="bg-white">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="grid lg:grid-cols-[0.95fr_1.05fr] gap-14 items-start">
+          <div class="fade-up">
+            <p class="uppercase tracking-[4px] text-sm text-slate-500 mb-5">Investment Services</p>
+            <h1 class="text-4xl md:text-6xl font-bold text-slate-900 leading-tight">Mutual fund advisory tailored for NRIs.</h1>
+            <p class="mt-8 text-lg text-slate-600 leading-relaxed">Access a curated range of mutual funds with goal-specific portfolios, NRI-friendly documentation support, and ongoing fund monitoring that keeps your investments on track.</p>
+            <div class="mt-10 flex flex-wrap gap-4">
+              <a href="index.html#contact" class="btn-gold px-8 py-4 rounded-full font-semibold text-sm">Talk to an Advisor</a>
+            </div>
+          </div>
+          <div class="section-panel p-8 fade-up">
+            <h2 class="text-2xl font-bold text-slate-900 mb-6">Why choose our mutual fund advisory</h2>
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div class="service-card rounded-2xl p-5">
+                <h3 class="font-bold text-slate-900 mb-2">Diversified access</h3>
+                <p>We recommend equity, debt, hybrid, and international funds that match your risk profile and investment horizon.</p>
+              </div>
+              <div class="service-card rounded-2xl p-5">
+                <h3 class="font-bold text-slate-900 mb-2">Custom allocation</h3>
+                <p>Your portfolio is structured around goals such as retirement, education, wealth preservation, or legacy transfer.</p>
+              </div>
+              <div class="service-card rounded-2xl p-5">
+                <h3 class="font-bold text-slate-900 mb-2">Compliance support</h3>
+                <p>We help you navigate NRI investment documentation, account requirements, and repatriation guidelines.</p>
+              </div>
+              <div class="service-card rounded-2xl p-5">
+                <h3 class="font-bold text-slate-900 mb-2">Active monitoring</h3>
+                <p>We review fund performance and rebalance portfolios proactively to reflect changing market conditions.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-20">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="rounded-3xl bg-white border border-slate-200 p-10 shadow-sm">
+          <h2 class="text-3xl font-bold text-slate-900 mb-6">Mutual fund planning that balances growth and stability</h2>
+          <div class="grid gap-8 lg:grid-cols-3">
+            <div>
+              <h3 class="text-xl font-semibold text-slate-900 mb-3">Portfolio structure</h3>
+              <p class="text-slate-600 leading-relaxed">We blend fund categories to create a balanced portfolio with suitable exposure to growth and income.</p>
+            </div>
+            <div>
+              <h3 class="text-xl font-semibold text-slate-900 mb-3">Risk management</h3>
+              <p class="text-slate-600 leading-relaxed">Our process helps limit downside risk while keeping you positioned for long-term compounding.</p>
+            </div>
+            <div>
+              <h3 class="text-xl font-semibold text-slate-900 mb-3">NRI fund insights</h3>
+              <p class="text-slate-600 leading-relaxed">We provide clarity on fund fees, performance, tax treatment, and suitability for your overseas residency status.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="bg-slate-950 text-slate-400 py-14">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid gap-10 md:grid-cols-[1.4fr_0.6fr] items-start">
+        <div>
+          <h4 class="text-white font-semibold mb-5">Disclaimer</h4>
+          <p class="leading-relaxed text-sm">Mutual fund investments are subject to market risks, read all scheme related documents carefully.</p>          <a href="disclosures.html" class="footer-link mt-4 inline-block">Disclosures</a>
+        </div>
+        <div class="flex flex-col justify-end gap-6">
+          <div class="border-t border-slate-800 pt-8 text-sm flex flex-col md:flex-row items-center justify-between gap-4">
+            <p>&copy; 2026 NRI TAX & INVEST SERVICES. All Rights Reserved.</p>
+            <div class="flex gap-6"><a href="index.html" class="footer-link">Home</a><a href="index.html#contact" class="footer-link">Contact</a><a href="privacy.html" class="footer-link">Privacy Policy</a><a href="terms.html" class="footer-link">Terms</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="main.js" defer></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

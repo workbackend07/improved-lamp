@@ -1,0 +1,105 @@
+370:    <a data-test-id="global-header__video-link" data-analytics-element-id="Video" class="global-header__navigation-link global-header__navigation-link--current" href="/free-stock-video/">Video</a>
+439:          <a href="/free-stock-video/new/" class="global-navigation__link">
+444:          <a href="/free-stock-video/background/" class="global-navigation__link">
+454:          <a href="/free-stock-video/nature/" class="global-navigation__link" data-action="click->global--sub-navigation--sub-navigation#openModal">
+459:                <a href="/free-stock-video/sky/" class="global-navigation__link">
+462:                <a href="/free-stock-video/sea/" class="global-navigation__link">
+465:                <a href="/free-stock-video/beach/" class="global-navigation__link">
+468:                <a href="/free-stock-video/water/" class="global-navigation__link">
+471:                <a href="/free-stock-video/flower/" class="global-navigation__link">
+474:                <a href="/free-stock-video/snow/" class="global-navigation__link">
+477:                <a href="/free-stock-video/rain/" class="global-navigation__link">
+480:                <a href="/free-stock-video/fire/" class="global-navigation__link">
+483:                <a href="/free-stock-video/forest/" class="global-navigation__link">
+486:                <a href="/free-stock-video/sunset/" class="global-navigation__link">
+489:                <a href="/free-stock-video/sun/" class="global-navigation__link">
+492:                <a href="/free-stock-video/smoke/" class="global-navigation__link">
+495:                <a href="/free-stock-video/night/" class="global-navigation__link">
+498:                <a href="/free-stock-video/space/" class="global-navigation__link">
+501:                <a href="/free-stock-video/earth/" class="global-navigation__link">
+504:                <a href="/free-stock-video/cloud/" class="global-navigation__link">
+511:          <a href="/free-stock-video/lifestyle/" class="global-navigation__link" data-action="click->global--sub-navigation--sub-navigation#openModal">
+516:                <a href="/free-stock-video/people/" class="global-navigation__link">
+519:                <a href="/free-stock-video/woman/" class="global-navigation__link">
+522:                <a href="/free-stock-video/man/" class="global-navigation__link">
+525:                <a href="/free-stock-video/couple/" class="global-navigation__link">
+528:                <a href="/free-stock-video/girl/" class="global-navigation__link">
+531:                <a href="/free-stock-video/business/" class="global-navigation__link">
+534:                <a href="/free-stock-video/sport/" class="global-navigation__link">
+537:                <a href="/free-stock-video/dance/" class="global-navigation__link">
+540:                <a href="/free-stock-video/music/" class="global-navigation__link">
+543:                <a href="/free-stock-video/house/" class="global-navigation__link">
+546:                <a href="/free-stock-video/love/" class="global-navigation__link">
+549:                <a href="/free-stock-video/family/" class="global-navigation__link">
+552:                <a href="/free-stock-video/party/" class="global-navigation__link">
+555:                <a href="/free-stock-video/fashion/" class="global-navigation__link">
+558:                <a href="/free-stock-video/baby/" class="global-navigation__link">
+565:          <a href="/free-stock-video/animal/" class="global-navigation__link" data-action="click->global--sub-navigation--sub-navigation#openModal">
+570:                <a href="/free-stock-video/pet/" class="global-navigation__link">
+573:                <a href="/free-stock-video/dog/" class="global-navigation__link">
+576:                <a href="/free-stock-video/cat/" class="global-navigation__link">
+579:                <a href="/free-stock-video/bird/" class="global-navigation__link">
+582:                <a href="/free-stock-video/monkey/" class="global-navigation__link">
+585:                <a href="/free-stock-video/shark/" class="global-navigation__link">
+588:                <a href="/free-stock-video/reptile/" class="global-navigation__link">
+591:                <a href="/free-stock-video/safari/" class="global-navigation__link">
+594:                <a href="/free-stock-video/zoo/" class="global-navigation__link">
+597:                <a href="/free-stock-video/kitten/" class="global-navigation__link">
+600:                <a href="/free-stock-video/fish/" class="global-navigation__link">
+603:                <a href="/free-stock-video/wildlife/" class="global-navigation__link">
+610:          <a href="/free-stock-video/food/" class="global-navigation__link" data-action="click->global--sub-navigation--sub-navigation#openModal">
+615:                <a href="/free-stock-video/drink/" class="global-navigation__link">
+618:                <a href="/free-stock-video/coffee/" class="global-navigation__link">
+621:                <a href="/free-stock-video/tea/" class="global-navigation__link">
+624:                <a href="/free-stock-video/fruit/" class="global-navigation__link">
+627:                <a href="/free-stock-video/corn/" class="global-navigation__link">
+630:                <a href="/free-stock-video/beer/" class="global-navigation__link">
+633:                <a href="/free-stock-video/cocktail/" class="global-navigation__link">
+636:                <a href="/free-stock-video/salad/" class="global-navigation__link">
+639:                <a href="/free-stock-video/eating/" class="global-navigation__link">
+642:                <a href="/free-stock-video/vegetable/" class="global-navigation__link">
+645:                <a href="/free-stock-video/fast-food/" class="global-navigation__link">
+648:                <a href="/free-stock-video/restaurant/" class="global-navigation__link">
+655:          <a href="/free-stock-video/transport/" class="global-navigation__link" data-action="click->global--sub-navigation--sub-navigation#openModal">
+660:                <a href="/free-stock-video/car/" class="global-navigation__link">
+663:                <a href="/free-stock-video/street/" class="global-navigation__link">
+666:                <a href="/free-stock-video/city/" class="global-navigation__link">
+669:                <a href="/free-stock-video/traffic/" class="global-navigation__link">
+672:                <a href="/free-stock-video/trains/" class="global-navigation__link">
+675:                <a href="/free-stock-video/truck/" class="global-navigation__link">
+678:                <a href="/free-stock-video/airplane/" class="global-navigation__link">
+681:                <a href="/free-stock-video/taxi/" class="global-navigation__link">
+684:                <a href="/free-stock-video/bicycle/" class="global-navigation__link">
+687:                <a href="/free-stock-video/motorcycle/" class="global-navigation__link">
+690:                <a href="/free-stock-video/drive/" class="global-navigation__link">
+693:                <a href="/free-stock-video/road/" class="global-navigation__link">
+705:                <a href="/free-stock-video/double-exposure/" class="global-navigation__link">
+708:                <a href="/free-stock-video/valentines-day/" class="global-navigation__link">
+711:                <a href="https://mixkit.co/free-stock-video/discover/background/?orientation=vertical" class="global-navigation__link">
+714:                <a href="/free-stock-video/green-screen/" class="global-navigation__link">
+717:                <a href="/free-stock-video/music/" class="global-navigation__link">
+720:                <a href="/free-stock-video/gore/" class="global-navigation__link">
+723:                <a href="/free-stock-video/christmas/" class="global-navigation__link">
+726:                <a href="/free-stock-video/abstract/" class="global-navigation__link">
+729:                <a href="/free-stock-video/light/" class="global-navigation__link">
+732:                <a href="/free-stock-video/discover/?resolution=4k" class="global-navigation__link">
+735:                <a href="/free-stock-video/countdown/" class="global-navigation__link">
+738:                <a href="/free-stock-video/kiss/" class="global-navigation__link">
+741:                <a href="/free-stock-video/romance/" class="global-navigation__link">
+744:                <a href="/free-stock-video/funny/" class="global-navigation__link">
+747:                <a href="/free-stock-video/intro/" class="global-navigation__link">
+753:                <a href="/free-stock-video/spark/" class="global-navigation__link">
+756:                <a href="/free-stock-video/horror/" class="global-navigation__link">
+785:      <a class="breadcrumbs__item breadcrumbs__item--link" data-test-id="breadcrumbs__item--1" data-analytics-element-id="level-1" data-analytics-element-label="Free Stock Video" href="https://mixkit.co/free-stock-video/">Free Stock Video</a>
+804:          Also check out <a href="/free-stock-video/time-lapse/">Time lapse</a>, <a href="/free-stock-video/united-states/">United States</a>, <a href="/free-stock-video/cloud/">Cloud</a>, <a href="/free-stock-video/pan-shot/">Pan Shot</a>, <a href="/free-stock-video/building/">Building</a>, <a href="/free-stock-video/stock/">Stock</a> and <a href="/free-stock-video/architecture/">Architecture</a>.
+832:            <turbo-frame id="banner-frame" src="/free-stock-video/discover/stock%20points/banner-frame/?analytics_context=post+hero&amp;filter_4k=false&amp;utm_campaign_slug=cs_video_search_results&amp;vertical_filter=false" loading="lazy">
+912:      <a href="/free-stock-video/city-full-of-buildings-4339/" class="item-grid-video-player__overlay-link">
+922:          <a href="/free-stock-video/city-full-of-buildings-4339/">City full of buildings</a>
+933:            <turbo-frame id="banner-frame" src="/free-stock-video/discover/stock%20points/banner-frame/?analytics_context=mid+page+banner&amp;filter_4k=false&amp;utm_campaign_slug=cs_video_search_results&amp;vertical_filter=false" loading="lazy">
+1063:    <a class="global-footer-link-column__title" data-test-id="global-footer-link-column__title--554cfab393" href="/free-stock-video/">Videos</a>
+1067:      <a class="global-footer-link-column__link" data-test-id="global-footer-link-column__link--554cfab393--0" href="/free-stock-video/discover/?resolution=4k">4K Videos</a>
+1068:      <a class="global-footer-link-column__link" data-test-id="global-footer-link-column__link--554cfab393--1" href="/free-stock-video/nature/">Nature</a>
+1069:      <a class="global-footer-link-column__link" data-test-id="global-footer-link-column__link--554cfab393--2" href="/free-stock-video/lifestyle/">Lifestyle</a>
+1070:      <a class="global-footer-link-column__link" data-test-id="global-footer-link-column__link--554cfab393--3" href="/free-stock-video/business/">Business</a>
+1071:      <a class="global-footer-link-column__link" data-test-id="global-footer-link-column__link--554cfab393--4" href="/free-stock-video/animal/">Animals</a>
+1072:      <a class="global-footer-link-column__link" data-test-id="global-footer-link-column__link--554cfab393--5" href="/free-stock-video/zoom-virtual-background/">Zoom Backgrounds</a>
